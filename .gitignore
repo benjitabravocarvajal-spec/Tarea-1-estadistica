@@ -5,3 +5,6 @@ __pycache__/
 
 data/raw/colegios_independencia_PAES2025.csv
 .DS_Store
+data/raw/winequality_red.csv
+data/raw/winequality_white.csv
+data/raw/winequality.names
