@@ -1,16 +1,13 @@
-# Tarea 1 — MA3402 Estadística
-
-(Falta: describir modelo-revisar la estructura-describir mejor las instrucciones)
-
+# Tareas 1, 2 y 3 — MA3402 Estadística
 
 Grupo: Miguel Astudillo-Nyx Butelmann-Benjamin Bravo-Gonzalo Castro
 
 ## Descripción
-Modelo de call center (rellenar)
+La tarea 3 consiste en aplicar herramientas de la estadística Bayesiana y Machine Learning al analisis de datos, en particular, para analizar datos sobre parametros fisicoquímicos y de calidad en vino, usando un dataset público. 
 
 ## Estructura
 - `data/`: datos crudos y procesados
-- `notebooks/`: los 4 notebooks de la tarea (uno por parte)
+- `notebooks/`: los notebooks de cada tarea (uno por parte)
 - `src/`: funciones auxiliares reutilizadas entre notebooks
 - `results/`: gráficos y outputs generados
 

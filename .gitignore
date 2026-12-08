@@ -7,4 +7,4 @@ data/raw/colegios_independencia_PAES2025.csv
 .DS_Store
 data/raw/winequality-red.csv
 data/raw/winequality-white.csv
-data/raw/winequality.names
+data/raw/winequality.names.DS_Store
